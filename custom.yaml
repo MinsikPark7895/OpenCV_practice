@@ -1,0 +1,7 @@
+path: datasets/
+train: train
+val: val
+nc: 2
+names:
+	0: apple
+	1: orange
